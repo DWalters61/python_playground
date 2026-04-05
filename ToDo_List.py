@@ -1,3 +1,8 @@
+#The below python code demonstrates the use of lists, live chnages to lists, loops and user input for a an interactivity
+
+
+
+
 todo_list = []
 
 while True:
