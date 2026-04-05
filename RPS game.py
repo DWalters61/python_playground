@@ -1,3 +1,5 @@
+#The below python code is a game of Rock, Paper or Scissors, demonstrating the use of loops, user input and computer randomisation
+
 import random 
 
 player_wins = 0
